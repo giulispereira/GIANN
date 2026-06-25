@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(img/background.png);
+    background-size: cover;
+    font-family: "Afacad", sans-serif;
+    color: #ffffff;
+    overflow-x: hidden; 
+    padding-top: 3rem;
+}
+
+a{
+    text-decoration: none;
+    color: #ffffff;
+    
+}
+ul{
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+}
+li {
+    list-style: none;
+    display: flex;
+    cursor: pointer; 
+    padding-bottom: 5px; 
+    border-bottom: 2px solid transparent; 
+    transition: all 0.3s ease; 
+}
+
+
+li:hover {
+    color: #ff69b4; 
+    border-bottom: 2px solid rgba(255, 20, 147, 1); 
+    
+    
+    text-shadow: 
+        0 0 8px rgba(255, 20, 147, 0.8),
+        0 0 15px rgba(255, 20, 147, 0.5);
+    
+
+    box-shadow: 0 4px 10px -2px rgba(255, 20, 147, 0.7);
+}
+li{
+    list-style: none;
+    display: flex;
+}
+h1{
+    display: flex;
+    justify-self: center;
+    padding-top: 3rem;
+    font-size: 3rem;
+    color: #ff69b4;
+    padding-bottom: 3rem;
+}
+
+
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    padding-bottom: 6rem; 
+}
+
+
+.marquee-content {
+    display: flex;
+    gap: 4rem; 
+    width: max-content;
+    
+    animation: rolar 20s linear infinite; 
+}
+
+
+.one img{
+    width: 20rem;
+    height: auto;
+    display: block; 
+}
+
+.marquee-container:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+
+@keyframes rolar {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        
+        transform: translateX(-50%); 
+    }
+}
+
+
+footer .logo{
+    width: 7rem;
+    display: flex;
+    justify-self: center;
+    padding-bottom: 1rem;
+}
+
+footer .masc{
+    width: 5rem;
+}
+
+.direitos{
+    text-transform: uppercase;
+    font-weight: 900;
+    border: #F7A8CB 0.2rem solid;
+    background-color: #F7A8CB;
+    padding: 0.7rem 1rem 0.7rem 1rem;
+    border-radius: 1rem;
+}
+
+.roda{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 3rem;
+}

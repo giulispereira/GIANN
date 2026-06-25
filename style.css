@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(img/background.png);
+    background-size: cover;
+    font-family: "Afacad", sans-serif;
+    color: #ffffff;
+    padding: 3rem 1rem 2rem 1rem;
+    font-size: 1.5rem;
+}
+header li{
+    list-style: none;
+    display: flex;
+}
+header menu{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 9rem;
+    padding-left: 3.6rem;
+    padding-right: 3.6rem;
+}
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 7rem;
+}
+header li {
+    list-style: none;
+    display: flex;
+    cursor: pointer; 
+    padding-bottom: 5px; 
+    border-bottom: 2px solid transparent; 
+    transition: all 0.3s ease; 
+}
+
+
+header li:hover {
+    color: #ff69b4; 
+    border-bottom: 2px solid rgba(255, 20, 147, 1); 
+    
+    
+    text-shadow: 
+        0 0 8px rgba(255, 20, 147, 0.8),
+        0 0 15px rgba(255, 20, 147, 0.5);
+    
+    
+    box-shadow: 0 4px 10px -2px rgba(255, 20, 147, 0.7);
+}
+header img{
+    height: 22rem;
+    display: flex;
+    justify-self: center;
+}
+header h3{
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    line-height: 1.6rem;
+    font-size: 1.5rem;
+
+}
+header span{
+    text-transform: uppercase;
+    font-size: 2.6rem;
+}
+
+.hard{
+    width: 100%;
+    max-width: 90rem; 
+    margin: 0.3rem auto;
+    padding: 7rem;
+    
+    
+    border-radius: 40px; 
+    
+    
+    background: rgba(255, 255, 255, 0.03); 
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(16px); 
+    
+    /* A BORDA: Fina e levemente transparente */
+    border: 1px solid rgba(248, 156, 202, 0.4); 
+    
+    
+    box-shadow: 
+        0 0 15px rgba(255, 20, 147, 0.3),        
+        0 0 30px rgba(255, 20, 147, 0.1),        
+        inset 0 0 15px rgba(255, 20, 147, 0.4);  
+
+    display: flex;
+    justify-content: space-around;
+    line-height: 5rem;
+}
+
+.hard h2{
+    font-size: 10rem;
+}
+.hard h3{
+    display: flex;
+    justify-content: space-around;
+}
+.skill{
+    text-transform: uppercase;
+    font-weight: 900;
+    padding-left: 14rem;
+}
+
+.summ{
+    padding: 12rem 0 12rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.parag{
+    padding-top: 4rem;
+    font-weight: 400;
+    width: 46rem;
+    line-height: 1.5rem;
+}
+.pro{
+    text-transform: uppercase;
+    font-weight: 900;
+    font-size: 4rem;
+}
+.sum{
+    text-transform: uppercase;
+    font-weight: 900;
+    line-height: 0rem;
+    padding-left: 20rem;
+    font-size: 3rem;
+}
+.cards {
+    padding: 13rem 2rem;
+    display: grid;
+    
+    grid-template-columns: 21rem 21rem; 
+    justify-content: center;            
+    gap: 9rem;                           
+}
+
+.cards img {
+    width: 100%; 
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease; 
+}
+
+.cards img:hover {
+    transform: scale(1.05); 
+}
